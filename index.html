@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Acappella Group Spin Wheel</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Acappella Group Spin Wheel</h1>
+        
+        <div class="options">
+            <button id="withoutMezzo" class="option-btn active">Without Mezzo</button>
+            <button id="withMezzo" class="option-btn">With Mezzo</button>
+        </div>
+
+        <div id="wheelContainer" class="wheel-container">
+            <!-- Wheels will be dynamically generated here -->
+        </div>
+
+        <div class="controls">
+            <button id="spinAll" class="spin-btn">Spin All Wheels</button>
+            <button id="reset" class="reset-btn">Reset</button>
+        </div>
+
+        <div id="results" class="results">
+            <h2>Selected Members:</h2>
+            <div id="selectedMembers"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
